@@ -1,0 +1,45 @@
+*{
+padding:0;
+margin:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+.head{
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+box-shadow:0 4px 8px #ccc;
+}
+
+.head button{
+padding:8px 20px;
+background:black;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+table{
+width:650px;
+margin:40px auto;
+border-collapse:collapse;
+text-align:center;
+}
+
+thead{
+background:black;
+color:white;
+}
+
+thead th{
+padding:10px;
+}
+
+tbody td{
+padding:10px;
+border-bottom:1px solid #ccc;
+}
